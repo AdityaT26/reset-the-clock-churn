@@ -1,0 +1,6 @@
+# Course dataset is not redistributed
+telecom/
+*.csv
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
